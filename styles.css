@@ -189,3 +189,25 @@ header.site nav a { white-space: nowrap; }
 }
 .banner code { font-family: var(--mono); color: var(--gold2); user-select: all; }
 .locked .box .buy-msg { margin-top: 6px; }
+
+/* ---------- video pack ---------- */
+.video-pack {
+  display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 36px; align-items: center;
+  background: var(--card); border: 1px solid rgba(230,184,92,.4); border-radius: 20px; padding: 24px;
+}
+.video-pack video { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: #000; display: block; }
+.video-pack h2 { font-family: "Cormorant", Georgia, serif; font-weight: 600; font-size: clamp(32px, 5vw, 46px); line-height: 1.05; margin: 0 0 12px; }
+.steps { list-style: none; counter-reset: step; margin: 0 0 22px; padding: 0; display: grid; gap: 14px; }
+.steps li { counter-increment: step; position: relative; padding-left: 48px; }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 4px; width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--gold); color: #1a1408; font-weight: 800;
+}
+.steps b, .steps span { display: block; }
+.steps span { color: var(--muted); font-size: 15px; }
+.btn.big { padding: 15px 26px; font-size: 18px; }
+@media (max-width: 760px) {
+  .video-pack { grid-template-columns: 1fr; gap: 22px; padding: 18px; }
+  .video-pack video { max-width: 320px; margin-inline: auto; }
+}
+@media (max-width: 420px) { header.site .brand span { display: none; } }

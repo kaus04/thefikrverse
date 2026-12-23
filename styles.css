@@ -225,3 +225,10 @@ header.site nav a { white-space: nowrap; }
 .vp-after { margin: 14px 0 0; }
 .vp-after .vp-line { display: inline-block; font-size: 14px; }
 .grid:has(> .card-wrap) { row-gap: 24px; }
+
+/* ---------- sale price ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.sale-tag { display: inline-block; margin: 0 0 8px; padding: 4px 12px; border-radius: 99px; background: rgba(230,184,92,.16); color: var(--gold2, #f5d78e); border: 1px solid rgba(230,184,92,.5); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+s.was { color: var(--muted); font-weight: 400; text-decoration-thickness: 2px; }
+.price s.was { font-size: .6em; margin-right: 6px; }
+.vp-home-price { font-size: 30px; font-weight: 800; margin: 0 0 14px; }

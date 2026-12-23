@@ -211,3 +211,17 @@ header.site nav a { white-space: nowrap; }
   .video-pack video { max-width: 320px; margin-inline: auto; }
 }
 @media (max-width: 420px) { header.site .brand span { display: none; } }
+
+/* ---------- video pack line under tab cards ---------- */
+.card-wrap { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.card-wrap .card { flex: 1; }
+.vp-line {
+  display: block; padding: 8px 12px; border-radius: 12px; font-size: 13px; line-height: 1.35;
+  color: var(--muted); text-decoration: none; border: 1px dashed rgba(230,184,92,.35); background: rgba(230,184,92,.05);
+  overflow-wrap: anywhere;
+}
+.vp-line b { color: var(--gold2, #f5d78e); font-weight: 700; }
+.vp-line:hover { color: var(--text); border-color: var(--gold); }
+.vp-after { margin: 14px 0 0; }
+.vp-after .vp-line { display: inline-block; font-size: 14px; }
+.grid:has(> .card-wrap) { row-gap: 24px; }

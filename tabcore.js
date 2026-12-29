@@ -79,7 +79,8 @@ export function renderTab(text) {
 function colorize(line) {
   return escapeHtml(line)
     .replace(/(\d+)/g, '<b>$1</b>')
-    .replace(/([hp\/\\~b])(?=<b>|-|\||$)/g, '<i>$1</i>');
+    .replace(/([hp\/\\~b])(?=<b>|-|\||$)/g, '<i>$1</i>')
+    .replace(/(<\/b>)([r.])(?=-|\||$)/g, '$1<i>$2</i>');
 }
 
 /** Timeline for the player: [{t, midi, block, col}] in seconds at the given tempo. */
